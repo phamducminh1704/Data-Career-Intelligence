@@ -6,9 +6,9 @@ from sklearn.svm import LinearSVC
 from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score, classification_report, confusion_matrix
 import matplotlib.pyplot as plt
 sys.path.insert(0,str(Path(__file__).resolve().parent))
-from final_core_experiments import load_data, split_data, SKILLS, ROLES, slug
+from core_experiments import load_data, split_data, SKILLS, ROLES, slug
 
-BASE=Path(__file__).resolve().parents[1]; OUT=BASE/'results'/'final_core'; FIG=BASE/'figures'/'final_core'; MOD=BASE/'models'/'final_core'
+BASE=Path(__file__).resolve().parents[1]; OUT=BASE/'results'/'core'; FIG=BASE/'figures'/'core'; MOD=BASE/'models'/'core'
 for d in (OUT,FIG,MOD): d.mkdir(parents=True,exist_ok=True)
 
 def metric(name,y,p,tr,inf,note):

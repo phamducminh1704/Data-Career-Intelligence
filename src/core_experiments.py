@@ -16,9 +16,9 @@ from sklearn.tree import DecisionTreeClassifier
 
 BASE_DIR = Path(__file__).resolve().parents[1]
 RAW_DIR = BASE_DIR / 'data' / 'raw_midterm' / 'raw'
-OUT_DIR = BASE_DIR / 'results' / 'final_core'
-FIG_DIR = BASE_DIR / 'figures' / 'final_core'
-MODEL_DIR = BASE_DIR / 'models' / 'final_core'
+OUT_DIR = BASE_DIR / 'results' / 'core'
+FIG_DIR = BASE_DIR / 'figures' / 'core'
+MODEL_DIR = BASE_DIR / 'models' / 'core'
 for d in (OUT_DIR, FIG_DIR, MODEL_DIR): d.mkdir(parents=True, exist_ok=True)
 RANDOM_SEED = 42
 ROLES = ['Data Analyst','Data Engineer','Data Scientist','Machine Learning Engineer']

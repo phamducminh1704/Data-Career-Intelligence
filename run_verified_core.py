@@ -16,9 +16,9 @@ from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_sc
 
 BASE = Path(__file__).resolve().parent
 sys.path.insert(0, str(BASE / 'src'))
-from final_core_experiments import load_data, split_data, SKILLS
+from core_experiments import load_data, split_data, SKILLS
 
-OUT = BASE / 'results' / 'final_core'
+OUT = BASE / 'results' / 'core'
 OUT.mkdir(parents=True, exist_ok=True)
 
 def score(name, y, p, note):

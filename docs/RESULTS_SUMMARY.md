@@ -34,4 +34,4 @@ Moving from 40 binary skills to leakage-controlled TF-IDF text substantially imp
 
 ## Artifacts
 
-Verified numerical artifacts are under `results/final_core/`; figures are under `figures/final_core/`; selected model/vectorizer artifacts are under `models/final_core/`.
+Verified numerical artifacts are under `results/core/`; figures are under `figures/core/`; selected model/vectorizer artifacts are under `models/core/`.

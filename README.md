@@ -16,16 +16,16 @@ The verified core reported in this repository compares skills-only baselines, ma
 
 These are **reported results from the included project artifacts**, not results rerun for this GitHub package. The unmasked score is a leakage diagnostic; it is not the selected model.
 
-See `docs/FINAL_RESULTS_SUMMARY.md` and the plots under `figures/final_core/`.
+See `docs/RESULTS_SUMMARY.md` and the plots under `figures/core/`.
 
 ## Repository contents
 - `src/` — feature extraction, preprocessing, model training, and evaluation modules from the archived project.
 - `run_verified_core.py` — verified-core benchmark entry point.
 - `run_all.py` — original orchestration script; **some stages reference files absent from the supplied ZIP and are not currently runnable**.
 - `docs/` — methodology and verified evaluation notes.
-- `results/final_core/` — aggregate metrics, not raw job descriptions.
-- `figures/final_core/` — model comparisons, masking diagnostics and confusion matrix.
-- `models/final_core/` — selected model and vectorizer artifacts, included for provenance. Do not load unknown `.joblib` files from untrusted sources.
+- `results/core/` — aggregate metrics, not raw job descriptions.
+- `figures/core/` — model comparisons, masking diagnostics and confusion matrix.
+- `models/core/` — selected model and vectorizer artifacts, included for provenance. Do not load unknown `.joblib` files from untrusted sources.
 
 ## Environment and running
 

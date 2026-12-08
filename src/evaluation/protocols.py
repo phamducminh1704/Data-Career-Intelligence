@@ -10,7 +10,7 @@ from config import RESULTS_DIR
 
 def run_protocols():
     os.makedirs(RESULTS_DIR, exist_ok=True)
-    verified = os.path.join(RESULTS_DIR, 'final_core', 'model_comparison_verified.csv')
+    verified = os.path.join(RESULTS_DIR, 'core', 'model_comparison_verified.csv')
     if not os.path.exists(verified):
         raise FileNotFoundError(
             'Verified core comparison is missing. Run the verified core benchmark before evaluation aggregation.'
